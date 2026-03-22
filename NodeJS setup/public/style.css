@@ -1,0 +1,876 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter";
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #E9E9E9;
+  font-family: sans-serif;
+  background-color: #252525; 
+}
+
+.head {
+  height: 100vh; 
+  background-image: url("assets/Homebg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+}
+
+/* ------------------ Navigation ------------------ */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 0;
+  
+}
+
+#home {
+  width: 230px;
+  height: auto;
+}
+
+.nav {
+  height: 45px;
+  width: auto;
+}
+
+.leftnav, .rightnav {
+  position: relative;
+  display: inline-block;
+  margin-top: -4px;
+}
+
+#leftrect {
+  display: block;
+  margin-right: -24px;
+}
+
+#rightrect {
+  display: block;
+  margin-left: -24px;
+}
+
+#clickables, #clickables2 {
+  position: absolute;
+  top: 50%;
+  display: flex;
+  gap: 25px;
+}
+
+#clickables {
+  left: 50%;
+  transform: translate(-35%, -50%);
+}
+
+#clickables2 {
+  left: 50%;
+  transform: translate(-65%, -50%);
+}
+
+.navbuttons {
+  width: 20px;
+  height: auto;
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.navbuttons:hover {
+  transform: scale(1.2) rotate(5deg);
+  filter: drop-shadow(0 4px 8px rgba(255, 82, 82, 0.6));
+}
+
+#home {
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+#home:hover {
+  filter: drop-shadow(0 4px 8px rgba(255, 82, 82, 0.6));
+}
+
+/* ------------------- Welcome section ------------------ */
+#welcome{
+  padding: 150px 0px;
+  align-items: center;
+  justify-items: center;
+  font-size: 17px;
+}
+
+#welcome h1 {
+  font-size: 40px;
+}
+
+.expbutton {
+  padding-top: 65px;
+}
+
+#explore {
+  padding: 15px 35px;
+  border: none;
+  font-size: 18px;
+  background-color: #FF5252;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ------------------ Main Content section ------------------ */
+
+/* -------- Events section -------- */
+#content {
+  padding: 50px;
+  text-align: center;
+  color: rgb(255, 255, 255);
+  position: relative;
+  z-index: 2;
+  background-color: #252525;
+}
+
+#content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, #FF5252, transparent);
+  animation: expandLine 1s ease-out 0.5s both;
+}
+
+@keyframes expandLine {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100px;
+  }
+}
+
+#event {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  position: relative;
+}
+
+#event .rectangle {
+  transition: all 0.4s ease;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#event .rectangle:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 30px rgba(255, 82, 82, 0.3);
+}
+
+#event .rectangle img {
+  transition: transform 0.4s ease;
+}
+
+#event .rectangle:hover img {
+  transform: scale(1.05);
+}
+
+.rectangle {
+  width: 100%;
+  max-width: none;
+  padding: 5px 0;
+  background-color: #3C3C3C;
+  outline: none;
+}
+
+.rectangle img {
+  width: 90%;
+  display: block;
+  margin: 0 auto;
+}
+
+.btn-link {
+  padding: 15px 35px;
+  background: linear-gradient(135deg, #FF5252, #ff1744);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 82, 82, 0.3);
+  display: inline-block;
+  border: 2px solid transparent;
+}
+
+.btn-link::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn-link:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-link:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(255, 82, 82, 0.5);
+  background: linear-gradient(135deg, #ff1744, #FF5252);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.btn-link:active {
+  transform: translateY(-1px) scale(1.02);
+}
+
+.btn-link .ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  transform: scale(0);
+  animation: ripple-animation 0.6s ease-out;
+  pointer-events: none;
+}
+
+@keyframes ripple-animation {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* -------- Teams section -------- */
+.content2 {
+  min-height: 100vh;
+  padding: 50px;
+  text-align: center;
+  color: rgb(255, 255, 255);
+  position: relative;
+  background: radial-gradient(circle at 50% 50%, rgba(255, 82, 82, 0.05) 0%, transparent 70%);
+}
+
+.content2::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #FF5252, transparent);
+  animation: expandLine 1s ease-out;
+}
+
+.teams {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.teamcard {
+  position: relative;
+  width: 300px;  
+  overflow: hidden;
+}
+
+.teamimg {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: 0.3s ease;
+}
+
+.teaminfo {
+  position: absolute;
+  bottom: 5px;
+  left: 5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: 8px;
+}
+
+.teamlogo {
+  width: 58px;
+  height: auto;
+}
+
+.teaminfo h3 {
+  margin: 0;
+  font-size: 20px;
+  color: white;
+  font-weight: bold;
+}
+
+/* ------------------ Footer ------------------ */
+footer {
+  width: 100%;
+  background-color: #3C3C3C;
+  color: #E9E9E9;
+}
+
+.footer {
+  padding: 30px 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+}
+
+#rights {
+  text-align: right;
+}
+
+/* ------------------ Events Page ------------------ */
+.events-section {
+  max-width: 900px;
+  margin: auto;
+  padding: 0 20px;
+  color: white;
+}
+
+.event-card {
+  background-color: #3C3C3C;
+  padding: 30px 30px;
+  margin-bottom: 15px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.event-date {
+  padding-top: 30px;
+  margin-bottom: 15px;
+}
+
+.event-date h3 {
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+.event-time {
+  text-align: center;
+}
+
+.event-time p {
+  font-size: 26px;
+  font-weight: bold;
+  color: #FF5252;
+}
+
+.event-time span {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.matchup {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.team {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.team img {
+  width: 65px;
+}
+
+.team p {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.vs {
+  font-size: 30px;
+  font-weight: bold;
+  color: #FF5252;
+}
+
+.event-logo {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+.event-logo img {
+  width: 50px;
+  height: auto;
+  opacity: 0.85;
+}
+
+/* ------------------ Events Page ------------------ */
+.video-hero {
+  width: 100%;
+  height: 85vh;
+  overflow: hidden;
+  padding: 10px 0;
+  position: relative;
+}
+
+.video-hero::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, transparent 50%, rgba(0,0,0,0.3) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.video-hero video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+
+.teams-section {
+  padding: 60px 80px;
+  color: white;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.teams-section.scroll-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.region-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 22px;
+  margin-bottom: 30px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.region-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #FF5252, transparent);
+  transition: width 0.5s ease;
+}
+
+.region-title-animated::after {
+  width: 100%;
+}
+
+.region-title img {
+  width: 50px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  filter: drop-shadow(0 2px 4px rgba(255, 82, 82, 0.3));
+}
+
+.region-title:hover img {
+  filter: drop-shadow(0 4px 8px rgba(255, 82, 82, 0.6));
+}
+
+.teams-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 50px;
+  font-size: 20px;
+}
+
+.team-card {
+  background: linear-gradient(135deg, #3a3a3a, #2a2a2a);
+  padding: 10px 20px;
+  font-weight: bold;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.team-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 82, 82, 0.1), transparent);
+  transition: left 0.5s ease;
+}
+
+.team-card:hover::before {
+  left: 100%;
+}
+
+.team-card:hover {
+  border-color: #FF5252;
+  background: linear-gradient(135deg, #4a3a3a, #3a2a2a);
+  box-shadow: 0 5px 20px rgba(255, 82, 82, 0.3);
+}
+
+.team-card img {
+  width: 40px;
+  height: auto;
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.team-card:hover img {
+  filter: drop-shadow(0 4px 8px rgba(255, 82, 82, 0.5));
+}
+
+.team-card-animated {
+  animation: fadeInScale 0.5s ease-out both;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.team-card span {
+  transition: color 0.3s ease;
+}
+
+.team-card:hover span {
+  color: #FF5252;
+}
+
+/* ------------------ Animations ------------------ */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateY(-6px);
+    opacity: 1;
+  }
+}
+
+#welcome h1 {
+  animation: float 4s ease-in-out infinite, slideInDown 1s ease-out;
+  text-shadow: 0 0 20px rgba(255, 82, 82, 0.5);
+}
+
+#welcome p {
+  animation: float 4s ease-in-out infinite, fadeInUp 1s ease-out 0.3s both;
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.teamcard {
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+}
+
+.teamcard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 82, 82, 0.2), transparent);
+  transition: left 0.5s ease;
+  z-index: 1;
+}
+
+.teamcard:hover::before {
+  left: 100%;
+}
+
+.teamcard:hover .teamimg {
+  filter: brightness(80%) drop-shadow(0 0 20px rgba(255, 82, 82, 0.6));
+  transform: scale(1.1);
+}
+
+.teamcard:hover {
+  transform: translateY(-15px) scale(1.05);
+  box-shadow: 0 15px 40px rgba(255, 82, 82, 0.4);
+}
+
+.teamcard:hover .teaminfo {
+  transform: translateY(-5px);
+  background: rgba(255, 82, 82, 0.2);
+}
+
+.teamcard-animated {
+  animation: slideInUp 0.6s ease-out both;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.event-card:hover {
+  background-color: #4A4A4A;
+  transform: translateX(5px) scale(1.02);
+  box-shadow: 0 5px 20px rgba(255, 82, 82, 0.2);
+}
+
+.event-logo img:hover {
+  opacity: 1;
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+
+.live-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: linear-gradient(135deg, #FF5252, #ff1744);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 2px 10px rgba(255, 82, 82, 0.4);
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.live-badge.live {
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  animation: pulse-live 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse-live {
+  0%, 100% {
+    box-shadow: 0 2px 10px rgba(76, 175, 80, 0.4);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 2px 20px rgba(76, 175, 80, 0.8);
+    transform: scale(1.05);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 2px 10px rgba(255, 82, 82, 0.4);
+  }
+  50% {
+    box-shadow: 0 2px 15px rgba(255, 82, 82, 0.6);
+  }
+}
+
+.vs.pulse {
+  animation: pulse-vs 2s ease-in-out infinite;
+  text-shadow: 0 0 10px rgba(255, 82, 82, 0.5);
+}
+
+@keyframes pulse-vs {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.9;
+  }
+}
+
+.event-card {
+  border-left: 4px solid transparent;
+  overflow: hidden;
+  position: relative;
+}
+
+.event-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, #FF5252, transparent);
+  transform: scaleY(0);
+  transition: transform 0.3s ease;
+}
+
+.event-card:hover::before {
+  transform: scaleY(1);
+}
+
+.event-card:hover {
+  border-left-color: #FF5252;
+  box-shadow: 0 5px 20px rgba(255, 82, 82, 0.2);
+  transform: translateX(5px) scale(1.01);
+}
+
+.team img {
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.team:hover img {
+  transform: scale(1.15) rotate(5deg);
+  filter: drop-shadow(0 4px 8px rgba(255, 82, 82, 0.5));
+}
+
+.team:hover p {
+  color: #FF5252;
+  transform: scale(1.1);
+}
+
+.team p {
+  transition: all 0.3s ease;
+}
+
+.event-time p {
+  text-shadow: 0 0 10px rgba(255, 82, 82, 0.5);
+  transition: all 0.3s ease;
+}
+
+.event-card:hover .event-time p {
+  text-shadow: 0 0 15px rgba(255, 82, 82, 0.8);
+  transform: scale(1.05);
+}
+
+.event-card.reveal {
+  animation-delay: calc(var(--stagger-delay, 0) * 0.1s);
+}
+
+.event-date h3 {
+  position: relative;
+  display: inline-block;
+}
+
+.event-date h3::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #FF5252, transparent);
+  transition: width 0.5s ease;
+}
+
+.event-date.reveal.visible h3::after {
+  width: 100%;
+}
+
+.matchup {
+  transition: all 0.3s ease;
+}
+
+.event-card:hover .matchup {
+  transform: translateX(-50%) scale(1.02);
+}
+
+.events-section {
+  position: relative;
+}
+
+.events-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 50%, rgba(255, 82, 82, 0.05) 0%, transparent 50%),
+              radial-gradient(circle at 80% 50%, rgba(255, 82, 82, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+  animation: gradient-shift 10s ease-in-out infinite;
+}
+
+@keyframes gradient-shift {
+  0%, 100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}

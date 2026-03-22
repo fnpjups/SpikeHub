@@ -1,0 +1,19 @@
+// Middleware to check if user is authenticated
+const requireAuth = (req, res, next) => {
+    if (req.session && req.session.userId) {
+        return next();
+    } else {
+        return res.status(401).json({ error: 'Authentication required' });
+    }
+};
+
+// Middleware to check if user is admin
+const requireAdmin = (req, res, next) => {
+    if (req.session && req.session.userId && req.session.userRole === 'admin') {
+        return next();
+    } else {
+        return res.status(403).json({ error: 'Admin access required' });
+    }
+};
+
+module.exports = { requireAuth, requireAdmin };

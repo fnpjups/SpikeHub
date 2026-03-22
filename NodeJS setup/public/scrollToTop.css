@@ -1,0 +1,41 @@
+/* Scroll to Top Button */
+#scrollToTop {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #FF5252, #ff1744);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(255, 82, 82, 0.4);
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(0.8);
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+#scrollToTop.show {
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
+}
+
+#scrollToTop:hover {
+  background: linear-gradient(135deg, #ff1744, #FF5252);
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(255, 82, 82, 0.6);
+}
+
+#scrollToTop:active {
+  transform: scale(0.95);
+}

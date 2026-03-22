@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esport Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <header class="head">
+            <nav class="navbar">
+                <div class="leftnav">
+                    <img src="assets/Leftrectangle.png" class="nav" id="leftrect">
+                    <div id="clickables">
+                        <a href="Teams.html"><img src="assets/Buttons/Teams.png" class="navbuttons"></a>
+                        <a href="Events.html"><img src="assets/Buttons/VCT.png" class="navbuttons"></a>
+                        <a href="Login.html"><img src="assets/Buttons/Profile.png" class="navbuttons"></a>
+                    </div>
+                </div>
+                <a href="index.html">
+                    <img src="assets/Buttons/HomeButton.png" id="home">
+                </a>
+                <div class="rightnav">
+                    <img src="assets/Rightrectangle.png" class="nav" id="rightrect">
+                    <div id="clickables2">
+                        <a href="Teams.html"><img src="assets/Buttons/Teams.png" class="navbuttons"></a>
+                        <a href="Events.html"><img src="assets/Buttons/VCT.png" class="navbuttons"></a>
+                        <a href="Login.html"><img src="assets/Buttons/Profile.png" class="navbuttons"></a>
+                    </div>
+                </div>
+            </nav>
+            <!-------------------- Welcome Area -------------------->
+            <section>
+                <div id="welcome" class="reveal">
+                    <h1>Welcome to SpikeHub</h1>
+                    <p>Stay locked in. Every round, every league.</p>
+                    <div class="expbutton">
+                        <a href="#content" class="btn-link">
+                            Explore Now
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </header>
+        <!-------------------- Main Content -------------------->
+        <main> 
+            <section id="content">
+                <div class="reveal">
+                    <h1>Live Events</h1>
+                    <p>Catch upcoming and current matches plus tournaments here</p>
+                </div>
+            </section>
+            <section id="event">
+                <div class="rectangle">
+                    <img class="reveal" src="assets/Events.png">
+                </div>
+                <a href="Events.html" class="btn-link">
+                    View More
+                </a>
+            </section>
+            <section class="content2">
+                <div class="reveal">
+                    <h1>VCT Teams</h1>
+                    <p>Find your favorite teams and players</p>
+                </div>
+                <br><br>
+                <div class="teams reveal">
+                    <div class="teamcard">
+                        <a href="Teams.html#emea">
+                            <img src="assets/EMEA.png" class="teamimg">
+                            <div class="teaminfo">
+                                <img src="assets/emealogo.png" class="teamlogo">
+                                <h3>VCT EMEA</h3>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="teamcard">
+                        <a href="Teams.html#pacific">
+                            <img src="assets/Pacific.png" class="teamimg">
+                            <div class="teaminfo">
+                                <img src="assets/pacificlogo.png" class="teamlogo">
+                                <h3>VCT Pacific</h3>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="teamcard">
+                        <a href="Teams.html#americas">
+                            <img src="assets/Americas.png" class="teamimg">
+                            <div class="teaminfo">
+                                <img src="assets/americaslogo.png" class="teamlogo">
+                                <h3>VCT Americas</h3>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="teamcard">
+                        <a href="Teams.html#china">
+                            <img src="assets/China.png" class="teamimg">
+                            <div class="teaminfo">
+                                <img src="assets/chinalogo.png" class="teamlogo">
+                                <h3>VCT China</h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <br>
+        <footer>
+            <div class="footer">
+                <div id="contact" class="text">
+                    <h2>Contact</h2>
+                    <p>Phone: +971 56 374 5152</p>
+                    <p>Email: spikehub@gmail.com</p>
+                </div>
+                <div id="rights" class="text">
+                    <p>© 2025 Spike Hub. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+        <script src="script.js"></script>
+        <script src="navigation.js"></script>
+        <script src="home.js"></script>
+    </body>
+</html>

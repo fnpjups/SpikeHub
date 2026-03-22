@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - SpikeHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="leftnav">
+                <img src="assets/Leftrectangle.png" class="nav" id="leftrect">
+                <div id="clickables">
+                    <a href="Teams.html"><img src="assets/Buttons/Teams.png" class="navbuttons"></a>
+                    <a href="Events.html"><img src="assets/Buttons/VCT.png" class="navbuttons"></a>
+                    <a href="Login.html"><img src="assets/Buttons/Profile.png" class="navbuttons"></a>
+                </div>
+            </div>
+            <a href="index.html">
+                <img src="assets/Buttons/HomeButton.png" id="home">
+            </a>
+            <div class="rightnav">
+                <img src="assets/Rightrectangle.png" class="nav" id="rightrect">
+                <div id="clickables2">
+                    <a href="Teams.html"><img src="assets/Buttons/Teams.png" class="navbuttons"></a>
+                    <a href="Events.html"><img src="assets/Buttons/VCT.png" class="navbuttons"></a>
+                    <a href="Login.html"><img src="assets/Buttons/Profile.png" class="navbuttons"></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="admin-main">
+        <div class="admin-container">
+            <h1>Admin Panel - User Management</h1>
+            <div class="admin-controls">
+                <button id="refreshBtn" class="btn btn-primary">Refresh</button>
+                <button id="addUserBtn" class="btn btn-success">Add New User</button>
+                <button id="logoutBtn" class="btn btn-danger">Logout</button>
+            </div>
+
+            <div id="message" class="message"></div>
+
+            <!-- User Table -->
+            <div class="table-container">
+                <table id="usersTable" class="users-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Created At</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="usersTableBody">
+                        <!-- Users will be loaded here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Add/Edit User Modal -->
+    <div id="userModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle">Add New User</h2>
+            <form id="userForm">
+                <input type="hidden" id="userId">
+                
+                <div class="form-group">
+                    <label for="userName">Name:</label>
+                    <input type="text" id="userName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="userEmail">Email:</label>
+                    <input type="email" id="userEmail" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="userPassword">Password:</label>
+                    <input type="password" id="userPassword">
+                    <small id="passwordHelp">Leave empty to keep current password (edit mode only)</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="userRole">Role:</label>
+                    <select id="userRole" required>
+                        <option value="user">User</option>
+                        <option value="admin">Admin</option>
+                    </select>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Save</button>
+                    <button type="button" class="btn btn-secondary" id="cancelBtn">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

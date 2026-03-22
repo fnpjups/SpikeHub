@@ -1,0 +1,150 @@
+.profile-box {
+    min-height: 400px;
+    height: auto;
+    padding: 40px 30px;
+}
+
+#profileInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.profile-title {
+    color: #FF5252;
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.user-info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.info-label {
+    color: #E9E9E9;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.info-value {
+    color: #E9E9E9;
+    font-size: 14px;
+}
+
+.role-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: #757575;
+    color: white;
+}
+
+.role-badge.admin {
+    background-color: #FF5252;
+}
+
+.profile-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.profile-btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.logout-btn {
+    background-color: #FF5252;
+    color: white;
+}
+
+.logout-btn:hover {
+    background-color: #dc4343;
+    transform: translateY(-2px);
+}
+
+.delete-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #da190b;
+    transform: translateY(-2px);
+}
+
+.admin-link {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.admin-btn {
+    display: block;
+    padding: 12px 30px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.admin-btn:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+
+.message {
+    padding: 12px;
+    border-radius: 5px;
+    text-align: center;
+    display: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+.message.success {
+    background-color: #4CAF50;
+    color: white;
+    display: block;
+}
+
+.message.error {
+    background-color: #f44336;
+    color: white;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .info-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}

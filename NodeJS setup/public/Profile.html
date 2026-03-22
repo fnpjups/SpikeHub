@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - SpikeHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <div class="bgcontainer">
+        <header>
+            <nav class="navbar">
+                <div class="leftnav">
+                    <img src="assets/Leftrectangle.png" class="nav" id="leftrect">
+                    <div id="clickables">
+                        <a href="Teams.html"><img src="assets/Buttons/Teams.png" class="navbuttons"></a>
+                        <a href="Events.html"><img src="assets/Buttons/VCT.png" class="navbuttons"></a>
+                        <a href="Profile.html"><img src="assets/Buttons/Profile.png" class="navbuttons"></a>
+                    </div>
+                </div>
+                <a href="index.html">
+                    <img src="assets/Buttons/HomeButton.png" id="home">
+                </a>
+                <div class="rightnav">
+                    <img src="assets/Rightrectangle.png" class="nav" id="rightrect">
+                    <div id="clickables2">
+                        <a href="Teams.html"><img src="assets/Buttons/Teams.png" class="navbuttons"></a>
+                        <a href="Events.html"><img src="assets/Buttons/VCT.png" class="navbuttons"></a>
+                        <a href="Profile.html"><img src="assets/Buttons/Profile.png" class="navbuttons"></a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section class="LoginBox">
+                <div class="rectangle reveal profile-box">
+                    <div id="profileInfo">
+                        <h2 class="profile-title">My Profile</h2>
+                        
+                        <div id="userInfo" class="user-info">
+                            <div class="info-item">
+                                <span class="info-label">Name:</span>
+                                <span id="userName" class="info-value"></span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Email:</span>
+                                <span id="userEmail" class="info-value"></span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Account Type:</span>
+                                <span id="userRole" class="info-value role-badge"></span>
+                            </div>
+                        </div>
+
+                        <div id="message" class="message"></div>
+
+                        <div class="profile-actions">
+                            <button id="logoutBtn" class="profile-btn logout-btn">Log Out</button>
+                            <button id="deleteAccountBtn" class="profile-btn delete-btn">Delete Account</button>
+                        </div>
+
+                        <div id="adminLink" class="admin-link" style="display: none;">
+                            <a href="AdminPanel.html" class="admin-btn">Go to Admin Panel</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+    <script src="navigation.js"></script>
+    <script src="profile.js"></script>
+</body>
+</html>

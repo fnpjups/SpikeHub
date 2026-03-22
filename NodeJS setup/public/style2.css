@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.bgcontainer{
+    width: 100%;
+    height: 100vh;
+    z-index: -1;
+    position: absolute;
+    background-image: url("assets/Loginbg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+/* -------- Login/Sign up Area -------- */
+
+.LoginBox {
+    padding: 50px;
+    align-items: center;
+    justify-items: center;
+}
+
+.rectangle {
+    min-height: 380px;
+    height: auto;
+    width: 445px;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px); 
+    font-family: "Inter";
+}
+
+#info {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+    justify-items: center;
+    padding: 30px 0px;
+}
+
+.text {
+    color: white;
+    font-size: 12px;
+    padding: 5px 0px;
+}
+
+.input {
+    width: 300px;
+    height: 40px;
+    border-radius: 0;
+    border: none;
+    padding-left: 15px;
+}
+
+/* -------- Login/Sign up Button -------- */
+
+.SubButton{
+    display: flex;
+    flex-direction: column;
+}
+
+#submit {
+    padding: 10px 35px;
+    border: none;
+    font-size: 15px;
+    background-color: #FF5252;
+    color: white;
+    cursor: pointer;
+}
+
+#submit:hover {
+    background-color: #dc4343;
+}
+
+/* -------- Sign up with google Button -------- */
+
+.google {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 13px 20px;
+    font-size: 13px;
+    background-color: #cecece;
+    color: black;
+    text-decoration: none;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.google img {
+    width: 18px;
+    height: 18px;
+}
+
+.google:hover {
+    background-color: #bbbbbb;
+}
