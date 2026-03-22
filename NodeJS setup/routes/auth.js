@@ -135,10 +135,22 @@ router.post('/logout', (req, res) => {
 
 // Google OAuth Routes
 router.get('/google',
+    (req, res, next) => {
+        if (!passport.googleOAuthEnabled) {
+            return res.status(503).json({ error: 'Google sign-in is not configured on this server' });
+        }
+        return next();
+    },
     passport.authenticate('google', { scope: ['profile', 'email'] })
 );
 
 router.get('/google/callback',
+    (req, res, next) => {
+        if (!passport.googleOAuthEnabled) {
+            return res.redirect('/Login.html');
+        }
+        return next();
+    },
     passport.authenticate('google', { failureRedirect: '/Login.html' }),
     (req, res) => {
         // Set session
